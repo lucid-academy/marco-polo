@@ -2000,6 +2000,124 @@ body.ink #map .leaflet-tooltip.lbl.on{background:#312816e3;color:#ffdc94}
 @media(max-width:800px){#stage7{left:10px;bottom:69px;font-size:14px;padding:6px 9px}#stage7 strong{font-size:16px;margin-bottom:1px}}
 @media(max-height:500px),(max-width:800px) and (max-height:730px){#stage7{display:none}}
 </style>
+<style>/* Reading sizes shared by the standalone file and the hosted edition */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+#panel .tab{font-size:21px}
+#panel #tabs button{font-size:18px;padding:10px 3px;white-space:nowrap;min-height:44px}
+#panel .stepper select,#panel .card .names,#panel .litem small,#panel .intro .extras span,#panel .bookTools button,#panel .folio a,#panel .readSource a,#panel .sourceLinks a{font-size:18px}
+#panel #card .card .top,#panel .card .chip,#panel .card h3,#panel .caseTitle span{font-size:17px}
+#panel #card .card p,#panel .essay p,#panel .tl span{font-size:inherit}
+#panel .card .bookTools button{white-space:normal}
+#map .leaflet-tooltip.lbl{font-size:17px}
+body.modern #map .leaflet-tooltip.lbl{font-size:15px}
+#map .leaflet-tooltip.lbl.on,body.modern #map .leaflet-tooltip.lbl.on{font-size:19px}
+#legend{font-size:17px}
+@media(min-width:1200px){
+ #mapbar .seg button,#mapbar .btn{font-size:17px}
+}
+body.largeText #panel .tab,body.largeText #panel #card .card p,body.largeText #panel .essay p,body.largeText #panel .tl span{font-size:24px}
+body.largeText #panel #card .card .top,body.largeText #panel .stepper select,body.largeText #panel .litem small,body.largeText #panel .card .names{font-size:20px}
+body.largeText #map .leaflet-tooltip.lbl{font-size:19px}
+body.largeText #map .leaflet-tooltip.lbl.on{font-size:21px}
+#tabs button:focus-visible,#tab-trasy button:focus-visible,#china8 summary:focus-visible{outline:3px solid #884e25;outline-offset:-3px}
+#china8{border-block:1px solid #bba178;margin:12px 0;padding:12px 2px}
+#china8 summary{color:#79291c;font-size:1.04em;font-weight:600;cursor:pointer;line-height:1.2}
+#china8[open] summary{margin-bottom:14px}
+#tab-trasy{line-height:1.28;padding-top:16px}
+.r8head,.r8line,.r8tools,.r8eye{display:flex;align-items:center}
+.r8head,.r8line{justify-content:space-between;gap:6px}
+.r8head h2{color:#302115;font:600 25px/1.2 var(--caps);margin:0;letter-spacing:-.02em}
+#routeCount{color:#725329;font-size:17px;white-space:nowrap}
+#tab-trasy button{cursor:pointer;color:var(--ink);font-family:var(--serif)}
+.r8tools{gap:9px;margin:12px 0 15px}
+.r8tools button{background:#fffae990;border:1px solid #b49971;border-radius:4px;flex:1;font-size:18px;line-height:1.1;min-height:41px;padding:6px 3px}
+#tab-trasy #routesAll{background:#1b3c37;color:#fff4d5;border-color:#1b3c37}
+#tab-trasy #routesAll:hover{background:#27554e}
+.r8tools button:hover,.r8row .r8solo:hover{background:#ecd3a0}
+.r8row{position:relative;margin:0 0 10px}
+.r8toggle{position:relative;display:block;width:100%;padding:11px 14px 12px 15px;border:1px solid #c9ad7e;border-radius:4px;text-align:left;background:#fff9ebac;line-height:1.24;font-size:inherit;transition:background .18s,border-color .18s}
+.r8toggle::before{content:'';position:absolute;left:-1px;top:-1px;bottom:-1px;width:5px;border-radius:4px 0 0 4px;background:var(--stage)}
+.r8toggle[aria-pressed=false]{background:transparent;border-color:#cdbb9c}
+.r8toggle[aria-pressed=false]::before{background:repeating-linear-gradient(to bottom,var(--stage) 0 7px,transparent 7px 12px)}
+.r8row .r8toggle:hover{border-color:var(--stage);background:#fffaeb}
+.r8title{font-weight:600;font-size:1.08em;line-height:1.12}
+.r8eye{gap:5px;font:600 16px/1.1 var(--serif);color:var(--stage)}
+.r8eye svg{width:21px;height:21px}
+.r8toggle[aria-pressed=true] .slash8{display:none}
+.r8toggle[aria-pressed=false] .r8eye{color:#66553c}
+.r8date{display:block;color:var(--stage);font-size:.87em;font-weight:600;letter-spacing:.02em;min-height:35px;line-height:35px}
+.r8note{display:block;font-size:.94em;margin-top:3px}
+#tab-trasy .r8solo{position:absolute;right:9px;top:36px;font-weight:600;line-height:1.1;padding:6px 5px 7px;background:transparent;color:#7a2c20;border:none;text-decoration:underline;text-underline-offset:3px;font-size:17px;border-radius:3px}
+#tab-trasy .r8solo:hover{background:#f1ddba}
+.r8tip{font-style:italic;line-height:1.23;color:#5a432e;font-size:.89em;margin:15px 3px}
+body.largeText #tab-trasy .r8solo{top:42px;font-size:19px}
+@media(max-width:800px){
+ #panel #tabs button{font-size:clamp(15px,4.4vw,18px);padding:8px 2px;min-height:41px}
+ #panel .tab{font-size:20px}
+ #panel .stepper select{font-size:17px}
+ #map.z-lt35:not(.nolabels) .leaflet-tooltip.lbl.landmark:not(.on){font-size:15px}
+ body.largeText #map.z-lt35:not(.nolabels) .leaflet-tooltip.lbl.landmark:not(.on){font-size:17px}
+ #map .leaflet-tooltip.lbl{font-size:16px}
+ #tab-trasy{padding-top:10px}
+ .r8head h2{font-size:22px}
+ .r8tools{margin:8px 0 10px}
+ .r8tools button{font-size:17px}
+ .r8toggle{padding:10px 10px 12px 13px}
+ #tab-trasy .r8solo{right:6px;top:36px}
+ .r8note{font-size:.98em}
+}
+@media(max-width:370px),(min-width:621px) and (max-width:800px) and (max-height:520px){
+ .r8eye span{display:none}
+ .r8head h2{font-size:19px}
+ #routeCount,.r8tools button{font-size:16px}
+ #panel #tabs button{font-size:15px;padding-inline:1px}
+ body.largeText .r8title{font-size:.96em}
+ body.largeText #tab-trasy .r8solo{top:38px}
+}
+@media(min-width:621px) and (max-width:800px) and (max-height:520px){
+ #panel header{gap:4px;padding-inline:8px}
+ #panel #mapHome{font-size:15px}
+ #panel header .mini-seal{display:none}
+}
+@media(max-width:350px){
+ #mapbar #fitAll span{display:none}
+ #mapbar #fitAll::after{content:"Całość"}
+}
+@media(max-width:335px){#panel #tabs button{font-size:14px}}
+/* Keep both text panels clear of intro controls even on short screens. */
+#intro #iPause8{display:none;left:24px;right:auto;top:auto;bottom:22px}
+#intro[data-scene="2"] #iPause8,#intro[data-scene="3"] #iPause8{display:block}
+#intro .i-trans{font-size:clamp(21px,1.9vw,29px);line-height:1.25;text-wrap:pretty}
+#intro .i-src{font-size:17px;line-height:1.21;max-width:760px;text-wrap:balance}
+#intro .i-s3{padding-inline:7vw;text-wrap:balance}
+#intro .i-cap p{text-wrap:pretty}
+@media(max-width:800px) and (orientation:portrait),(max-width:620px){
+ #intro .i-s3{padding-inline:5.5vw}
+ #intro .i-trans{font-size:clamp(19px,5.25vw,23px);margin-top:19px}
+ #intro .i-src{font-size:16px}
+ #intro .i-incipit{font-size:clamp(23px,6.6vw,32px)}
+ #intro .i-cap{left:7%;width:86%;max-width:none;top:64%;text-align:center}
+ #intro .i-cap p{font-size:clamp(21px,5.75vw,29px);line-height:1.24;margin:14px 0}
+ #intro .i-callig{top:30%}
+ #intro #iPause8{left:13px;bottom:15px}
+}
+@media(max-height:665px){
+ #intro .i-incipit{font-size:clamp(20px,4.2vh,26px)}
+ #intro .i-trans{font-size:clamp(17px,3.4vh,20px);margin-top:13px}
+ #intro .i-src{font-size:15px;margin-top:10px}
+}
+@media(max-height:520px) and (orientation:landscape){
+ #intro .i-s3{padding-inline:4vw}
+ #intro .i-cap{left:6vw;width:60vw;max-width:none;top:50%;text-align:left}
+ #intro .i-cap p{font-size:clamp(17px,4.7vh,22px);margin:10px 0;line-height:1.13}
+ #intro .i-callig{top:50%;right:9vw;transform:translateY(-50%);flex-direction:column}
+ #intro .i-seal-wrap{display:none}
+ #intro .i-src{font-size:14px;max-width:98%}
+ #intro .i-trans{font-size:17px;line-height:1.15}
+ #intro .i-skip{top:7px;bottom:auto;padding:7px 10px}
+ #intro #iPause8,#intro #iNow{top:auto;bottom:7px}
+}
+</style>
 </head>
 <body class="antique">
 
@@ -2033,7 +2151,7 @@ body.ink #map .leaflet-tooltip.lbl.on{background:#312816e3;color:#ffdc94}
       <button id="rollStart"><svg viewBox="0 0 24 24"><path d="M7 3l14 9-14 9z"/></svg>Opowieść tuszem</button>
     </div>
     <form class="p4quick" id="p4cover" novalidate><label><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M12 6Q7 2 1 4V19Q7 17 12 21Q17 17 23 19V4Q17 2 12 6V21"/><path d="M16 4v8l2-1.6L20 12V4"/></svg>Strona <input type="text" inputmode="numeric" autocomplete="off" enterkeyhint="go" aria-label="Numer strony w książce" placeholder="np. 207" maxlength="12"></label><button type="submit">Na mapie →</button></form><div id="coverBookmark"></div>
-    <div class="coverMeta"><button id="iPlay">Krótki wstęp · 30 s</button><label><input type="checkbox" id="iMusic"> Muzyka</label></div>
+    <div class="coverMeta"><button id="iPlay">Wstęp · 44 s</button><label><input type="checkbox" id="iMusic"> Muzyka</label></div>
   </div>
 </section>
 
@@ -2076,7 +2194,7 @@ body.ink #map .leaflet-tooltip.lbl.on{background:#312816e3;color:#ffdc94}
       <div class="sub6"><button id="iLookup">Strona w książce</button><button id="iResume" hidden></button></div>
     </div>
   </section>
-  <button class="i-skip" id="iSkip">Pomiń wstęp ›</button><button class="i-skip" id="iSound6" aria-pressed="false">♫ Muzyka</button><button class="i-skip" id="iNow">Do mapy →</button>
+  <button class="i-skip" id="iPause8" type="button">Ⅱ Pauza</button><button class="i-skip" id="iSkip">Pomiń wstęp ›</button><button class="i-skip" id="iSound6" aria-pressed="false">♫ Muzyka</button><button class="i-skip" id="iNow">Do mapy →</button>
 </div>
 
 <div id="map"></div>
@@ -2092,7 +2210,7 @@ body.ink #map .leaflet-tooltip.lbl.on{background:#312816e3;color:#ffdc94}
     <button data-style="ink">Tusz</button>
     <button data-style="modern">Współczesna</button>
   </div>
-  <button class="btn" id="fitAll">Cała podróż</button>
+  <button class="btn" id="fitAll" aria-label="Cała podróż"><span>Cała podróż</span></button>
 <button class="btn" id="discover" aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9Q2 4 7 4h10q5 0 5 5v10H2zM2 10h20M6 4v15M18 4v15M10 10v4h4v-4"/></svg>Skarbiec</button><button class="btn" id="rollBtn" title="Obejrzyj opowieść tuszem">▶ Zwój</button><button class="btn" id="moreBtn" aria-controls="moreMenu" aria-expanded="false">Więcej ▾</button><div id="moreMenu" hidden><button class="btn" id="album6">Ilustracje z księgi</button><button class="btn" id="motion3"></button>  <button class="btn" id="musicBtn" title="Włącz lub wyłącz muzykę"><span class="bars"><i></i><i></i><i></i></span>Muzyka</button>
   <button class="btn" id="introBtn" title="Okładka i krótki wstęp">Okładka</button>
   <button class="btn" id="storyBtn" title="Mapa sama prowadzi przez całą podróż">▶ Podróż na mapie</button>
@@ -2180,7 +2298,7 @@ body.ink #map .leaflet-tooltip.lbl.on{background:#312816e3;color:#ffdc94}
     <button data-tab="miejsca">Miejsca</button>
     <button data-tab="zycie">Życie</button>
     <button data-tab="cuda">Cuda</button>
-    <button data-tab="prawda">Chiny?</button>
+    <button data-tab="trasy" aria-controls="tab-trasy">Trasy</button>
     <button data-tab="omapie">O mapie</button>
   </nav>
   <section class="tab on" id="tab-podroz">
@@ -2201,7 +2319,7 @@ body.ink #map .leaflet-tooltip.lbl.on{background:#312816e3;color:#ffdc94}
     <label class="wtoggle"><input type="checkbox" id="worldCb" checked> wydarzenia na świecie</label>
     <div class="tl" id="tline"></div></section>
   <section class="tab essay" id="tab-cuda"></section>
-  <section class="tab essay" id="tab-prawda"></section>
+  <section class="tab" id="tab-trasy"></section>
   <section class="tab essay" id="tab-omapie"></section>
 </aside>
 <dialog id="book6" aria-labelledby="book6title"><header><h2 id="book6title">Ilustracje z księgi</h2><button id="book6Close">Do mapy ×</button></header><main><p>Trzynaście ilustracji z angielskiego wydania Yule’a i Cordiera. Ryciny, reprodukcje miniatur i fotografie pochodzą z różnych epok. Każdy obraz można powiększyć i powiązać z miejscem na mapie.</p><div id="printGrid"></div></main></dialog>
@@ -4314,7 +4432,7 @@ function markBox(){
 $('#markLink').onclick=markBox
 $('#markCancel').onclick=()=>$('#marks').close()
 function textSize(v){document.body.classList.toggle('largeText',v);$('#textSize').textContent=v?'A−':'A+';$('#textSize').setAttribute('aria-pressed',String(v));store.set('mp-big',v?'1':'0')}
-textSize(store.get('mp-big')==='1');$('#textSize').onclick=()=>textSize(!document.body.classList.contains('largeText'))
+textSize(store.get('mp-big')==='1');$('#textSize').onclick=()=>{textSize(!document.body.classList.contains('largeText'));scheduleNames()}
 refreshMark()
 const more=$('#moreMenu'),moreBtn=$('#moreBtn')
 function menu(on){more.hidden=!on;moreBtn.setAttribute('aria-expanded',String(on))}
@@ -4489,10 +4607,21 @@ function mapLabel(p) {
   if (/ i /.test(t)) t = t.split(' i ')[0];
   return t;
 }
+// A stop can belong to several routes. Keep a single pin and tooltip per site.
+const stages8=ROUTES.map(r=>r.s)
+const stops8=new Map()
+for(const r of ROUTES)for(const sg of r.segs)for(const id of sg.pts){
+ if(typeof id!=='string')continue
+ if(!stops8.has(id))stops8.set(id,new Set([PLACE[id].s]))
+ stops8.get(id).add(r.s)
+}
+const shared8=new Map()
+for(const [id,keys] of stops8)if(keys.size>1)shared8.set(id,L.layerGroup().addTo(map))
+
 const markers = {};
 PLACES.forEach(p => {
   if (p.same) return;
-  const g = groups[p.s];
+  const g = shared8.get(p.id) || groups[p.s];
   if (p.r) L.circle(p.c, {radius: p.r * 1000, className: 'rgn', interactive: false}).addTo(g);
   const icon = L.divIcon({className: 'mkw', html: markHtml(p), iconSize: [16, 16], iconAnchor: [8, 8]});
   const m = L.marker(p.c, {icon: icon, keyboard: false, title: p.n, riseOnHover: true}).addTo(g);
@@ -5213,7 +5342,7 @@ function goStep(i, opts) {
   store.set('mp-step',String(cur));refreshMark();
   clearFocus();
   if(s.pl){
-    const group=PLACE[PLACE[s.pl].same||s.pl].s;if(!map.hasLayer(groups[group])){groups[group].addTo(map);$('#legend input[data-layer='+group+']').checked=true}
+    const mid8=PLACE[s.pl].same||s.pl,group=PLACE[mid8].s;if(!map.hasLayer(groups[group])&&!(markers[mid8]&&map.hasLayer(markers[mid8]))){groups[group].addTo(map);$('#legend input[data-layer='+group+']').checked=true}
     highlight(s.pl);
     const ps = prev >= 0 ? STEPS[prev] : null;
     const path = (!p4current && !tour && opts.fly !== false && ps && ps.pl && ps.part===s.part && Math.abs(prev - cur) === 1) ? findPath(ps.pl, s.pl) : null;
@@ -5305,8 +5434,8 @@ $('#tline').addEventListener('click', e => {
 });
 
 /* essays */
-$('#tab-prawda').innerHTML =
- '<h2>Czy Marco Polo naprawdę był w Chinach?</h2>' +
+const chinaEssay8 =
+ '<details id="china8"><summary>Czy Marco Polo naprawdę był w Chinach?</summary>' +
  '<p>Wątpliwości są stare — już współcześni podejrzewali Marca o przesadę. W 1995 r. brytyjska sinolożka Frances Wood zebrała argumenty sceptyków w książce <i>Did Marco Polo Go to China?</i></p>' +
  '<h3>Co budzi wątpliwości</h3><ul>' +
  '<li>Zaskakują niektóre przemilczenia, zwłaszcza brak wyraźnego opisu Wielkiego Muru, picia herbaty i używania pałeczek.</li>' +
@@ -5316,16 +5445,16 @@ $('#tab-prawda').innerHTML =
  '<h3>Co przemawia za tym, że był</h3><ul>' +
  '<li>Mur w znanej nam postaci zbudowano głównie za dynastii Ming, w XV–XVI w. Za Mongołów, którzy rządzili po obu jego stronach, dawne wały nie odgrywały roli.</li>' +
  '<li>Marco obracał się wśród Mongołów i przybyszów z Azji Środkowej, a nie chińskich urzędników. Perski był wtedy wspólnym językiem kupców i cudzoziemców w imperium — stąd perskie nazwy.</li>' +
- '<li>Ze źródłami chińskimi można porównać m.in. imiona trzech posłów Arguna w dokumencie z 1290 r., kościoły Mar Sargisa w Zhenjiang, pieniądze z soli i muszelek w Junnanie, produkcja soli i dochody skarbu. Te ostatnie dokładnie zbadał Hans Ulrich Vogel w książce <i>Marco Polo Was in China</i> (2013).</li>' +
+ '<li>Ze źródłami chińskimi można porównać m.in. imiona trzech posłów Arguna w dokumencie z 1290 r., kościoły Mar Sargisa w Zhenjiang, pieniądze z soli i muszelek w Junnanie, produkcję soli i dochody skarbu. Te ostatnie dokładnie zbadał Hans Ulrich Vogel w książce <i>Marco Polo Was in China</i> (2013).</li>' +
  '<li>Opisy Hangzhou, mostu Lugou, banknotów i poczty konnej zgadzają się z informacjami z innych źródeł.</li></ul>' +
  '<h3>Wniosek</h3>' +
- '<p>Większość historyków uważa dziś, że Marco w Chinach był, choć różne wersje książki zawierają legendy, wyolbrzymione liczby i niepotwierdzone opowieści o jego roli. Poszczególnych twierdzeń nie zawsze da się przypisać samemu Marcowi.</p>';
+ '<p>Większość historyków uważa dziś, że Marco w Chinach był, choć różne wersje książki zawierają legendy, wyolbrzymione liczby i niepotwierdzone opowieści o jego roli. Poszczególnych twierdzeń nie zawsze da się przypisać samemu Marcowi.</p></details>';
 
 $('#tab-omapie').innerHTML =
  '<h2>O mapie</h2><p>Pomoc do lektury „Opisania świata” w przekładzie Anny Ludwiki Czerny (W.A.B., 2025, wstęp i przypisy Mariana Lewickiego). Mapa obejmuje wybór miejsc. Spis treści wydania W.A.B. wyznacza początki ksiąg i części. Położenie rozdziałów wewnątrz tych części oszacowano według ich względnych długości w <a target="_blank" rel="noopener noreferrer" href="https://www.scribd.com/document/650362595/Opisanie-%C5%9Awiata-Polo-Marco">starszym wydaniu przekładu Anny Ludwiki Czerny</a>. Numerację porównano z odsyłaczami we wstępie do wydania W.A.B. Różnice składu i redakcji mogą przesuwać wynik o kilka stron. Dokładniejsze wyniki daje wyszukiwanie według numeru rozdziału podanego w książce cyframi rzymskimi. Krótkie nazwy tematów są opisami przygotowanymi do mapy. Przy rozdziałach o obyczajach, wojnach lub podróżach przez wiele miejsc punkt bywa jedynie odniesieniem geograficznym. Poprawki przypisania stron i zakładka są przechowywane lokalnie w przeglądarce.</p>' +
  '<p>W prologu losy bohaterów wybiegają aż do powrotu do Wenecji. Późniejsze opisy wracają do Azji. Dlatego ta sama nazwa może prowadzić do kilku różnych kart.</p>' +
- '<p>Karty zawierają autorskie opowieści, porównania i zagadki do lektury. Odsyłacze „Rozdziały w księdze” prowadzą do angielskiego wydania Yule’a i Cordiera. Warianty rękopisów i numeracja rozdziałów mogą się różnić od wydania W.A.B. Łączniki między kartami oraz ścieżki Skarbca pomagają porównywać tematy. Nie wyznaczają dodatkowej trasy Polów.</p><p>Ruch na szlakach pokazuje umowny kierunek i kolejność odcinków. Czas animacji nie odpowiada czasowi marszu ani rejsu. W menu „Więcej” można wyłączyć ruch. Ryciny Skarbca, okładka i dziewięć malowanych scen to współczesne ilustracje, częściowo przygotowane z pomocą AI. Okładka, faktura papieru, żurawie, łódka rybaka i wybrane motywy pejzażu pochodzą z projektu '+link('art')+'. Widoki miejsc, żaglowce oraz scenę w Genui przygotowano z pomocą AI. Wszystkie obrazy są artystyczną interpretacją podróży. Wygląd budynków, strojów i statków może różnić się od ich wyglądu w XIII wieku.</p>'+
- '<h3>Do dalszej lektury</h3><ul class="sourceLinks">'+Object.keys(bibliography).filter(k=>k!=='art').map(k=>'<li>'+link(k)+'</li>').join('')+'</ul>'+
+ '<p>Karty zawierają autorskie opowieści, porównania i zagadki do lektury. Odsyłacze „Rozdziały w księdze” prowadzą do angielskiego wydania Yule’a i Cordiera. Warianty rękopisów i numeracja rozdziałów mogą się różnić od wydania W.A.B. Łączniki między kartami oraz ścieżki Skarbca pomagają porównywać tematy. Nie wyznaczają dodatkowej trasy Polów.</p><p>Ruch na szlakach pokazuje umowny kierunek i kolejność odcinków. Czas animacji nie odpowiada czasowi marszu ani rejsu. W zakładce „Trasy” można wyświetlić wybrane etapy lub jedną trasę w powiększeniu. W menu „Więcej” można wyłączyć ruch. Ryciny Skarbca, okładka i dziewięć malowanych scen to współczesne ilustracje, częściowo przygotowane z pomocą AI. Okładka, faktura papieru, żurawie, łódka rybaka i wybrane motywy pejzażu pochodzą z projektu '+link('art')+'. Widoki miejsc, żaglowce oraz scenę w Genui przygotowano z pomocą AI. Wszystkie obrazy są artystyczną interpretacją podróży. Wygląd budynków, strojów i statków może różnić się od ich wyglądu w XIII wieku.</p>'+
+ chinaEssay8 + '<h3>Do dalszej lektury</h3><ul class="sourceLinks">'+Object.keys(bibliography).filter(k=>k!=='art').map(k=>'<li>'+link(k)+'</li>').join('')+'</ul>'+
  '<h3>Jak czytać znaczniki i linie</h3>' +
  '<p>Kolor oznacza etap podróży. Zielone punkty dotyczą wyprawy ojca i stryja, jeszcze bez Marca. Pełne kółko oznacza pobyt dobrze poświadczony w relacji, kółko z jasnym środkiem — prawdopodobnie był; kółko w połowie wypełnione — nie wiadomo; puste — zna miejsce tylko ze słyszenia. Przerywana obwódka wokół znacznika i przerywany okrąg na mapie oznaczają, że położenie jest sporne lub przybliżone. Romb oznacza wydarzenie.</p>' +
  '<p>Linie łączą kolejne miejsca w kolejności podróży, ale nie odwzorowują dokładnych dróg. Linia ciągła oznacza odcinek lepiej poświadczony, przerywana — przybliżony; kropkowana — droga nieznana.</p>' +
@@ -5370,6 +5499,101 @@ $$('#legend input[data-layer]').forEach(cb => {
     const a = activeId; activeId = null; if (a) highlight(a);
   };
 });
+
+const descriptions8={
+ p1:['Ojciec i stryj','Niccolò i Maffeo ruszają z Konstantynopola nad Wołgę. W Bucharze dołączają do poselstwa jadącego do Kubilaja.'],
+ p2:['Droga do Chin','Marco wypływa z Wenecji z ojcem i stryjem. Z Ormuzu jadą lądem przez Pamir i oazy pustyni aż do Szangdu.'],
+ p3:['W służbie Kubilaja','Od stolicy chana szlaki rozchodzą się ku Junnanowi i portowi w Zajtunie. Przebieg wypraw odtworzono z opisów krain.'],
+ p4:['Powrót do Wenecji','Z Zajtunu statki płyną ku Sumatrze i dalej do Ormuzu. Przez Persję i Morze Czarne podróżnicy wracają do Wenecji.']
+}
+const routesPanel=$('#tab-trasy')
+const eye8='<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M2 12Q12 -3 22 12Q12 27 2 12Z"/><circle cx="12" cy="12" r="3"/><path class="slash8" d="M3 3l18 18"/></svg>'
+routesPanel.innerHTML='<div class="r8head"><h2>Trasy podróży</h2><span id="routeCount" aria-live="polite"></span></div>'+
+ '<div class="r8tools"><button id="routesAll">Pokaż wszystkie</button><button id="routesNone">Ukryj wszystkie</button></div>'+
+ stages8.map(k=>{
+  const [name,note]=descriptions8[k]
+  return '<div class="r8row" style="--stage:var(--'+k+')">'+
+    '<button class="r8toggle" type="button" data-route="'+k+'" aria-pressed="true" aria-controls="map" aria-labelledby="r8name'+k+' r8date'+k+'" aria-describedby="r8note'+k+'">'+
+    '<span class="r8line"><span class="r8title" id="r8name'+k+'">'+name+'</span><span class="r8eye">'+eye8+'<span></span></span></span>'+
+    '<span class="r8date" id="r8date'+k+'">'+STAGES[k].y+'</span>'+
+    '<span class="r8note" id="r8note'+k+'">'+note+'</span></button>'+
+    '<button class="r8solo" type="button" data-solo="'+k+'" aria-label="Pokaż tylko tę trasę i dopasuj widok. '+name+'">Tylko ta trasa</button></div>'
+ }).join('')+
+ '<p class="r8tip">Kolory odpowiadają liniom na mapie. Wspólne przystanki pozostają widoczne, dopóki prowadzi przez nie choć jedna z wybranych tras.</p>'
+function enabled8(k){return map.hasLayer(groups[k])}
+function layer8(k,on){
+ if(enabled8(k)===on)return
+ if(on)groups[k].addTo(map)
+ else map.removeLayer(groups[k])
+}
+const other8=['op','ze','zy']
+let prior8=null
+function sync8(){
+ const visible=stages8.filter(enabled8)
+ const count=$('#routeCount')
+ const text='Na mapie '+visible.length+' z 4'
+ if(count.textContent!==text)count.textContent=text
+ for(const k of [...stages8,...other8])$('#legend input[data-layer="'+k+'"]').checked=enabled8(k)
+ for(const el of routesPanel.querySelectorAll('[data-route]')){
+  const on=enabled8(el.dataset.route)
+  el.setAttribute('aria-pressed',String(on))
+  el.querySelector('.r8eye span').textContent=on?'Widoczna':'Ukryta'
+  el.title=(on?'Ukryj trasę':'Pokaż trasę')+' · '+descriptions8[el.dataset.route][0]
+ }
+ for(const [id,g] of shared8){
+  const key=Array.from(stops8.get(id)).find(enabled8)
+  if(key&&!map.hasLayer(g))g.addTo(map)
+  if(!key&&map.hasLayer(g))map.removeLayer(g)
+  const pin=markers[id].getElement()?.querySelector('.mk')
+  if(key&&pin&&pin.dataset.stage8!==key){
+    for(const k of stops8.get(id))pin.classList.toggle('s-'+k,key===k)
+    pin.dataset.stage8=key
+  }
+ }
+ if(activeId&&markers[activeId]&&map.hasLayer(markers[activeId]))setActiveClass(activeId,true)
+ scheduleNames()
+}
+let batching8=false
+map.on('layeradd layerremove',e=>{
+ if(batching8)return
+ const k=Object.keys(groups).find(k=>groups[k]===e.layer)
+ if(!k)return
+ if(prior8&&other8.includes(k))prior8[k]=enabled8(k)
+ if(prior8&&stages8.includes(k)&&stages8.filter(enabled8).length!==1)restore8()
+ sync8()
+})
+function restore8(){
+ if(!prior8)return
+ const saved=prior8;prior8=null
+ for(const k of other8)layer8(k,saved[k])
+}
+function choose8(keys,solo=false){
+ firstPass.finish();stopTraveler();map.stop();clearFocus()
+ batching8=true
+ try{
+  if(solo){
+    if(!prior8)prior8=Object.fromEntries(other8.map(k=>[k,enabled8(k)]))
+    for(const k of other8)layer8(k,false)
+  }else restore8()
+  for(const k of stages8)layer8(k,keys.includes(k))
+ }finally{batching8=false;sync8()}
+ if(!keys.length)return
+ const bounds=L.latLngBounds([])
+ for(const r of ROUTES)if(keys.includes(r.s))for(const sg of r.segs)for(const p of sg.pts)bounds.extend(ll(p))
+ if(keys.length===4)bounds.extend(PLACE.genua.c)
+ const mobile=innerWidth<=800
+ const pad=keys.length===4?FIT:{paddingTopLeft:mobile?[22,61]:[44,95],paddingBottomRight:mobile?[36,65]:[60,70]}
+ map.fitBounds(bounds,{...pad,maxZoom:6,animate:false})
+}
+routesPanel.addEventListener('click',e=>{
+ const button=e.target.closest('button');if(!button)return
+ const {route,solo}=button.dataset
+ if(route)choose8(stages8.filter(k=>k===route?!enabled8(k):enabled8(k)))
+ else if(solo)choose8([solo],true)
+ else if(button.id==='routesAll')choose8(stages8)
+ else if(button.id==='routesNone')choose8([])
+})
+sync8()
 
 /* toast */
 let toastT = null;
@@ -6063,7 +6287,46 @@ window.App = {
   }
 
   /* ---------- sequence ---------- */
-  function at(ms, fn) { timers.push(setTimeout(fn, ms)); }
+// Keep the remaining time on the two reading panels, also when the tab is hidden.
+  const pause8=$('#iPause8')
+  let stopped8=false,hidden8=false
+  function arm8(item){
+    item.due=performance.now()+item.left
+    item.id=setTimeout(()=>{
+      timers=timers.filter(t=>t!==item)
+      item.fn()
+    },item.left)
+  }
+  function at(ms,fn){
+    const item={left:ms,fn}
+    timers.push(item)
+    arm8(item)
+  }
+  function resetTimers8(){
+    timers.forEach(t=>clearTimeout(t.id))
+    timers=[]
+    stopped8=hidden8=false
+    pause8.textContent='Ⅱ Pauza'
+  }
+  function hold8(hold){
+    if(hold===stopped8)return
+    stopped8=hold
+    pause8.textContent=hold?'▶ Wznów':'Ⅱ Pauza'
+    if(hold){
+      const now=performance.now()
+      for(const item of timers){
+        clearTimeout(item.id)
+        item.left=Math.max(0,item.due-now)
+      }
+    }else timers.forEach(arm8)
+  }
+  pause8.onclick=()=>hold8(!stopped8)
+  document.addEventListener('visibilitychange',()=>{
+    if(!running||!['2','3'].includes(intro.dataset.scene))return
+    if(document.hidden&&!stopped8){hidden8=true;hold8(true)}
+    else if(!document.hidden&&hidden8){hidden8=false;hold8(false)}
+  })
+
   function scene(n) { intro.dataset.scene=n
     intro.querySelectorAll('section').forEach(el=>{el.inert=n===0?!el.classList.contains('i-start'):!el.classList.contains('i-s'+n)})
     document.querySelectorAll('#mapbar,#panel,#legend,#map').forEach(el=>el.inert=true)
@@ -6082,7 +6345,8 @@ window.App = {
     if (withMusic) Music.start(INTRO_LEVEL, {wind: true, delayMelody: 2.6});
     else if (Music.isOn()) Music.stop();
     reflectSound();
-    const size = Math.round(Math.min(window.innerHeight * 0.30, 260));
+    const portrait8=matchMedia('(max-width:800px) and (orientation:portrait),(max-width:620px) and (orientation:portrait)').matches
+    const size = Math.round(Math.min(innerHeight*.30, innerWidth*(portrait8?.40:.22),260));
     intro.style.setProperty('--cs', size + 'px');
     scene(1);
     at(150, () => intro.classList.add('paper'));
@@ -6090,23 +6354,23 @@ window.App = {
     at(1100, () => $('.blot.b1').classList.add('on'));
     at(1700, () => $('.blot.b2').classList.add('on'));
     at(2300, () => { scene(2); writeChars(['大', '元'], ['#iC1', '#iC2'], size); });
-    at(3600, () => $('.i-cap .l1').classList.add('on'));
-    at(5200, () => $('.i-cap .l2').classList.add('on'));
-    at(7600, () => { $('.i-seal-wrap').classList.add('on'); Music.hit(1); });
-    at(9600, () => { scene(3); });
-    at(9900, () => $('.i-incipit').classList.add('on'));
-    at(12200, () => $('.i-trans').classList.add('on'));
-    at(13600, () => $('.i-src').classList.add('on'));
-    at(15600, () => { $('.i-flood').classList.add('on'); Music.hit(0.6); });
-    at(16700, () => { scene(4); intro.classList.remove('paper'); buildMap(); });
-    at(17100, () => { $('.i-s4').classList.add('on'); drawRoute(7600); kenBurns(); });
-    at(17900, () => { $('.i-flood').classList.add('out'); $('.i-flood').classList.remove('on'); });
-    at(25300, () => { scene(5); Music.hit(0.9); Music.chime(); });
-    at(25500, () => $('.i-sash').classList.add('on'));
-    at(26200, () => $('.i-title').classList.add('on'));
-    at(26900, () => $('.i-title2').classList.add('on'));
-    at(27500, () => $('.i-title3').classList.add('on'));
-    at(28100, showDoors6);
+    at(2950, () => $('.i-cap .l1').classList.add('on'));
+    at(5900, () => $('.i-cap .l2').classList.add('on'));
+    at(11500, () => { $('.i-seal-wrap').classList.add('on'); Music.hit(1); });
+    at(15500, () => { scene(3); });
+    at(15800, () => $('.i-incipit').classList.add('on'));
+    at(17600, () => $('.i-trans').classList.add('on'));
+    at(20700, () => $('.i-src').classList.add('on'));
+    at(31600, () => { $('.i-flood').classList.add('on'); Music.hit(0.6); });
+    at(32700, () => { scene(4); intro.classList.remove('paper'); buildMap(); });
+    at(33100, () => { $('.i-s4').classList.add('on'); drawRoute(7600); kenBurns(); });
+    at(33900, () => { $('.i-flood').classList.add('out'); $('.i-flood').classList.remove('on'); });
+    at(41300, () => { scene(5); Music.hit(0.9); Music.chime(); });
+    at(41500, () => $('.i-sash').classList.add('on'));
+    at(42200, () => $('.i-title').classList.add('on'));
+    at(42900, () => $('.i-title2').classList.add('on'));
+    at(43500, () => $('.i-title3').classList.add('on'));
+    at(44100, showDoors6);
   }
   function kenBurns() {
     const wrap = $('.i-mapwrap');
@@ -6119,7 +6383,7 @@ window.App = {
     });
   }
   function finish(fast) {
-    timers.forEach(clearTimeout); timers = [];
+    resetTimers8();
     if (raf) cancelAnimationFrame(raf);
     running = false;
     store.set('mp-intro-seen', '1');
@@ -6149,7 +6413,7 @@ window.App = {
  if(document.activeElement===$('#iSkip'))$('#iGo').focus({preventScroll:true})
 }
 function skip6(){
- timers.forEach(clearTimeout);timers=[]
+ resetTimers8();
  if(raf)cancelAnimationFrame(raf)
  intro.classList.remove('paper')
  $('.i-flood').classList.remove('on')
@@ -6200,7 +6464,7 @@ $('#iResume').onclick=()=>$('#coverBookmark button')?.click()
     if (e.key === 'Escape') finish(true);
   });
   function reset() {
-    timers.forEach(clearTimeout); timers = [];
+    resetTimers8();
     if (raf) cancelAnimationFrame(raf);
     intro.classList.remove('done', 'leaving', 'paper');
     intro.querySelectorAll('.on, .shown, .out').forEach(el => el.classList.remove('on', 'shown', 'out'));

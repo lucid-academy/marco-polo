@@ -8,7 +8,9 @@ Mapa towarzyszy lekturze „Opisania świata” w przekładzie Anny Ludwiki Czer
 
 Spis treści wyznacza początki ksiąg i części. Powiązania stron z rozdziałami wewnątrz części są przybliżone. Zakładki i poprawki pozostają w przeglądarce.
 
-Pierwsze wyświetlenie całej mapy pokazuje kolejno cztery etapy wypraw. Ruch można wyłączyć w menu „Więcej”. Jeśli przeglądarka wstrzyma dźwięk, uruchomi go pierwsze kliknięcie lub dotknięcie ekranu.
+Wstęp trwa 44 sekundy. Na obu planszach z tekstem przycisk „Pauza” pozwala zatrzymać opowieść na czas lektury. Jeśli przeglądarka wstrzyma dźwięk, uruchomi go pierwsze kliknięcie lub dotknięcie ekranu.
+
+Przy pierwszym wyświetleniu mapy pojawiają się kolejno cztery szlaki. W zakładce „Trasy” kliknięcie opisu pokazuje lub ukrywa wybrany etap. Przycisk „Tylko ta trasa” pozwala obejrzeć jeden szlak w powiększeniu. Ruch można wyłączyć w menu „Więcej”, a rozmiar tekstu zmienić przyciskiem „A+” lub „A−”. Tekst o pobycie Marca Polo w Chinach znajduje się w zakładce „O mapie”.
 
 ## Źródła i materiały
 
